@@ -1,0 +1,95 @@
+body { 
+font-family: Arial, Helvetica, sans-serif; 
+background: #f4f6f8; 
+margin: 0; 
+padding: 30px; 
+}
+
+.container {
+max-width: 760px; 
+margin: 0 auto; 
+background: #fff; 
+border: 1px solid #ddd; 
+}
+
+.container h2 {
+margin: 0; 
+padding: 18px; 
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+thead th {
+background: #007bbd;
+color: #fff;
+padding: 12px;
+text-align: left;
+}
+
+tbody td {
+padding: 12px;
+border-bottom: 1px solid #e3e3e3;
+}
+
+tbody td:first-child, thead th:first-child { 
+text-align: center;
+width: 50px;
+}
+
+.footer {
+display: flex;
+justify-content: space-between;
+background: #eee;
+padding: 12px;
+font-size: 14px;
+}
+
+.buttons {
+text-align: right;
+padding: 15px;
+}
+.btn {
+display: inline-block;
+padding: 7px 12px;
+color: #fff;
+font-weight: bold;
+font-size: 13px;
+text-decoration: none;
+border: none;
+cursor: pointer;
+font-family: inherit;
+}
+.btn-console  { background: #bf8f00; }
+.btn-delete   { background: #ff0000; }
+.btn-update   { background: #000; }
+.btn-add      { background: #00b100; }
+.btn-cancel   { background: #888; }
+
+form { padding: 20px; }
+form p { margin: 0 0 15px; }
+
+label {
+display: inline-block;
+width: 80px;
+}
+
+input[type=text], input[type=number] {
+padding: 6px;
+width: 260px;
+border: 1px solid #aaa;
+}
+
+.message { 
+padding: 10px 20px;
+color: #a00;
+}
+
+pre { background: #1e1e1e;
+color: #9cdcfe;
+padding: 15px;
+margin: 0;
+overflow: auto;
+}
